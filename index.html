@@ -1,0 +1,6 @@
+// 弾を円形に配置する計算
+let angle = (i * 360 / bulletCount); // 弾ごとの角度
+let radian = angle * Math.PI / 180; // 弧度法に変換
+
+let vx = Math.cos(radian) * speed; // X方向の速度
+let vy = Math.sin(radian) * speed; // Y方向の速度
